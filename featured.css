@@ -146,3 +146,7 @@ html, body { overflow-x: clip; }
 
 /* Logo de ChatGPT es negro: se invierte para verse en fondo oscuro */
 .matrix-badge img[src*="ChatGPT-Logo"] { filter: invert(1); }
+
+/* Logos oficiales en negro: versión clara para fondo oscuro */
+.matrix-badge img[src$="/expo.svg"] { filter: brightness(0) invert(1); }
+.matrix-badge img[src$="/nextjs.svg"] { filter: invert(1); }
