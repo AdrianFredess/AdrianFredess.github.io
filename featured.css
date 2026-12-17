@@ -132,3 +132,17 @@ html, body { overflow-x: clip; }
   .case-media .gallery-grid--wide { grid-template-columns: repeat(2, minmax(0,1fr)) !important; gap: 8px !important; }
   .case-media .gallery-grid--phones { grid-template-columns: repeat(3, minmax(0,1fr)) !important; gap: 8px !important; }
 }
+
+/* Stack: categoría a lo ancho */
+.matrix-category--wide { grid-column: 1 / -1; }
+
+/* Botones de metal líquido: el texto gris (#666) no se leía sobre fondo oscuro */
+.liquid-metal-label { color: rgba(255,255,255,.9); }
+.hero .cta .liquid-metal-root:first-child .liquid-metal-label,
+.final-cta .cta .liquid-metal-root:first-child .liquid-metal-label { color: var(--accent); font-weight: 600; }
+
+/* Tecnologías sin logo: mismo formato que las demás, con un punto en lugar del ícono */
+.matrix-badge--plain::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); opacity: .75; margin: 0 5px 0 4px; flex: none; }
+
+/* Logo de ChatGPT es negro: se invierte para verse en fondo oscuro */
+.matrix-badge img[src*="ChatGPT-Logo"] { filter: invert(1); }
