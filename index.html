@@ -70,7 +70,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css?v=icons-hd4">
-  <link rel="stylesheet" href="./featured.css?v=2026-12d">
+  <link rel="stylesheet" href="./featured.css?v=2026-12e">
   <link rel="stylesheet" href="./modals.css?v=1">
 </head>
 
@@ -82,10 +82,10 @@
       <a href="#home" class="brand" aria-label="Ir a inicio">Adrián Fredes</a>
       <ul class="nav-links">
         <li><a href="#home">Inicio</a></li>
-        <li><a href="#sobre-mi">Sobre mí</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#proceso">Cómo trabajo</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
       </ul>
       <div class="nav-actions header-dock" aria-label="Contacto rápido">
         <a class="icon-btn wa" href="https://wa.me/5492612084544" target="_blank" rel="noopener"
@@ -124,10 +124,10 @@
     <div class="mobile-menu-inner">
       <ul class="mobile-links" role="list">
         <li><a href="#home">Inicio</a></li>
-        <li><a href="#sobre-mi">Sobre mí</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#proceso">Cómo trabajo</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
       </ul>
       <div class="mobile-actions" aria-label="Contacto rápido">
         <a class="icon-btn wa" href="https://wa.me/5492612084544" target="_blank" rel="noopener"
@@ -163,7 +163,7 @@
         <div class="hero-copy">
           <h1><span class="hero-name">Adrián Fredes</span></h1>
           <p class="subtitle">T&eacute;cnico Universitario en Programaci&oacute;n · Desarrollador Full-Stack</p>
-          <p class="hero-pitch">Hago webs, apps y sistemas con IA para que tu negocio atienda, venda y se organice sin tareas manuales.</p>
+          <p class="hero-pitch">Webs, apps y sistemas con IA para que tu negocio venda m&aacute;s y trabaje menos a mano.</p>
           <p class="hero-availability"><span class="dot" aria-hidden="true"></span>Disponible para proyectos · Mendoza y remoto</p>
           <div class="cta">
             <a href="https://wa.me/5492612084544?text=Hola%20Adri%C3%A1n%2C%20vi%20tu%20portfolio%20y%20quiero%20contarte%20un%20proyecto." target="_blank" rel="noopener" class="btn btn-primary btn-liquid">Contame tu proyecto</a>
@@ -172,6 +172,7 @@
               Descargar CV
             </a>
           </div>
+          <p class="hero-clients"><span>Clientes</span> Delta · Cubika · Alto Chori · Grupo Cardozo</p>
         </div>
         <div class="hero-image-wrapper">
           <div class="hero-image-3d">
@@ -192,11 +193,171 @@
 
     <section class="proof container" aria-label="En pocas palabras">
       <ul class="proof-list">
-        <li><strong>T&iacute;tulo UTN</strong><span>T&eacute;cnico Universitario en Programaci&oacute;n, 2026</span></li>
-        <li><strong>Web + app + panel</strong><span>Productos completos, incluida la app para iOS y Android</span></li>
-        <li><strong>IA que trabaja</strong><span>Asistentes que responden con los datos reales de tu negocio</span></li>
-        <li><strong>Precio cerrado</strong><span>Pag&aacute;s por el producto terminado, no por hora</span></li>
+        <li><strong>T&iacute;tulo UTN</strong><span>T&eacute;cnico en Programaci&oacute;n</span></li>
+        <li><strong>Web, app y panel</strong><span>Incluida la app para iOS y Android</span></li>
+        <li><strong>IA que trabaja</strong><span>Responde con los datos de tu negocio</span></li>
+        <li><strong>Precio cerrado</strong><span>Por producto terminado, no por hora</span></li>
       </ul>
+    </section>
+
+    
+
+    <section id="proyectos" class="section projects-section reveal" aria-label="Proyectos">
+      <div class="container">
+        <p class="projects-eyebrow">Trabajo seleccionado</p>
+        <h2 class="section-title">Proyectos</h2>
+        <p class="projects-lead">Productos reales funcionando. Toc&aacute; uno para ver el caso con capturas.</p>
+
+        <div class="fgrid">
+          <article class="fcard" style="--tone:#f5c518">
+            <a href="#modal-delta" class="fcard-media open-modal" data-modal="#modal-delta" aria-label="Ver caso Delta">
+              <img src="assets/proyectos/delta-cover.webp" width="1200" height="750" alt="Delta: landing y app" loading="lazy" decoding="async">
+            </a>
+            <div class="fcard-body">
+              <p class="fcard-kind">Cliente · Fintech</p>
+              <h3>Delta</h3>
+              <p class="fcard-desc">Web, app para iOS y Android y panel. El due&ntilde;o edita todo y se ve al instante.</p>
+              <div class="featured-stack"><span>React</span><span>Expo</span><span>Supabase</span><span>n8n</span></div>
+              <a href="#modal-delta" class="card-link open-modal" data-modal="#modal-delta" aria-controls="modal-delta">Ver caso</a>
+            </div>
+          </article>
+          <article class="fcard" style="--tone:#7aa2ff">
+            <a href="#modal-nodo" class="fcard-media open-modal" data-modal="#modal-nodo" aria-label="Ver caso Nodo Omnicrm">
+              <img src="assets/proyectos/nodo-cover.webp" width="1200" height="750" alt="Nodo Omnicrm: bandeja y celular" loading="lazy" decoding="async">
+            </a>
+            <div class="fcard-body">
+              <p class="fcard-kind">Producto propio · CRM con IA</p>
+              <h3>Nodo Omnicrm</h3>
+              <p class="fcard-desc">WhatsApp, Instagram y Messenger en una bandeja, con un asistente que responde solo.</p>
+              <div class="featured-stack"><span>Next.js</span><span>NestJS</span><span>PostgreSQL</span><span>IA</span></div>
+              <a href="#modal-nodo" class="card-link open-modal" data-modal="#modal-nodo" aria-controls="modal-nodo">Ver caso</a>
+            </div>
+          </article>
+          <article class="fcard" style="--tone:#4fd1a5">
+            <a href="#modal-np" class="fcard-media open-modal" data-modal="#modal-np" aria-label="Ver caso Nodo Propiedades">
+              <img src="assets/proyectos/np-cover.webp" width="1200" height="750" alt="Nodo Propiedades: pipeline de leads" loading="lazy" decoding="async">
+            </a>
+            <div class="fcard-body">
+              <p class="fcard-kind">Tesis aprobada · Inmobiliarias</p>
+              <h3>Nodo Propiedades</h3>
+              <p class="fcard-desc">Bot con IA que atiende interesados y avisa al vendedor cuando hay una venta lista.</p>
+              <div class="featured-stack"><span>n8n</span><span>IA</span><span>React</span></div>
+              <a href="#modal-np" class="card-link open-modal" data-modal="#modal-np" aria-controls="modal-np">Ver caso</a>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="more-title">M&aacute;s trabajos</h3>
+        <div class="grid projects-grid">
+          <article class="card project-card">
+            <div class="card-media">
+              <img src="videos de proyectos/foodstore/inicio.jpg"
+                alt="FoodStore — inicio de la tienda" loading="lazy">
+              <span class="project-badge">Caso de estudio</span>
+            </div>
+            <div class="card-body">
+              <p class="result-metric">Gastronom&iacute;a · Web</p>
+              <h3>FoodStore</h3>
+              <p class="card-desc">Tienda online de pedidos con backoffice de cat&aacute;logo, stock y cocina en tiempo real.</p>
+              <a href="#modal-p4" class="card-link open-modal" data-modal="#modal-p4" aria-controls="modal-p4">Ver caso</a>
+            </div>
+          </article>
+          <article class="card project-card">
+            <div class="card-media">
+              <img src="videos de proyectos/alto chori/login.jpg"
+                alt="Alto Chori — pantalla de login" loading="lazy">
+              <span class="project-badge">Caso de estudio</span>
+            </div>
+            <div class="card-body">
+              <p class="result-metric">Gastronom&iacute;a · POS</p>
+              <h3>Alto Chori</h3>
+              <p class="card-desc">Sistema de caja, cocina y stock para parrilla.</p>
+              <a href="#modal-p3" class="card-link open-modal" data-modal="#modal-p3" aria-controls="modal-p3">Ver caso</a>
+            </div>
+          </article>
+          <article class="card project-card">
+            <div class="card-media">
+              <img src="cubika web proyecto 1/46a8ac6b-58a0-4409-9afd-6ee078d58b91.png"
+                alt="Proyecto 1 - imagen principal" loading="lazy">
+              <span class="project-badge">Caso de estudio</span>
+            </div>
+            <div class="card-body">
+              <p class="result-metric">Arquitectura · Web</p>
+              <h3>Cubika</h3>
+              <p class="card-desc">Sitio y panel de administraci&oacute;n para una empresa de arquitectura y construcci&oacute;n.</p>
+              <a href="#modal-p1" class="card-link open-modal" data-modal="#modal-p1" aria-controls="modal-p1">Ver caso</a>
+            </div>
+          </article>
+          <article class="card project-card">
+            <div class="card-media">
+              <img src="videos de proyectos/proyecto 2 video/3f3ea2f6-47e9-4919-88cc-01427464c179.png"
+                alt="Portada Grupo Cardozo Seguros Web" loading="lazy">
+              <span class="project-badge">Caso de estudio</span>
+            </div>
+            <div class="card-body">
+              <p class="result-metric">Seguros · Web</p>
+              <h3>Grupo Cardozo Seguros</h3>
+              <p class="card-desc">Web corporativa pensada para recibir consultas por WhatsApp.</p>
+              <a href="#modal-p2" class="card-link open-modal" data-modal="#modal-p2" aria-controls="modal-p2">Ver caso</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="section reveal" aria-label="Servicios">
+      <div class="container">
+        <h2 class="section-title">Servicios</h2>
+        <p class="services-lead">Eleg&iacute; por el problema. Si no sab&eacute;s cu&aacute;l es, escribime y lo vemos.</p>
+        <div class="grid services-grid">
+          <article class="service-card">
+            <span class="service-index" aria-hidden="true">01</span>
+            <div class="card-content">
+              <h3>Webs, apps y sistemas a medida</h3>
+              <p class="card-desc">Tiendas, paneles de gesti&oacute;n, sistemas de caja y apps para iOS y Android, para dejar el papel y las planillas.</p>
+              <p class="service-proof">Ejemplos: Delta, Alto Chori, Cubika.</p>
+              <div class="card-tags"><span>Web</span><span>App m&oacute;vil</span><span>Panel</span></div>
+              <a class="btn btn-secondary small btn-solution btn-liquid" target="_blank" rel="noopener"
+                href="https://wa.me/5492612084544?text=Hola%20Adri%C3%A1n%2C%20quiero%20una%20web/app/sistema%20para%20mi%20negocio.">Quiero un sistema</a>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-index" aria-hidden="true">02</span>
+            <div class="card-content">
+              <h3>Sistemas con IA integrada</h3>
+              <p class="card-desc">Asistentes que responden con los datos de tu negocio, califican clientes y avisan cuando hay una venta.</p>
+              <p class="service-proof">Ejemplos: Nodo Omnicrm, Nodo Propiedades.</p>
+              <div class="card-tags"><span>IA</span><span>WhatsApp</span><span>CRM</span></div>
+              <a class="btn btn-secondary small btn-solution btn-liquid" target="_blank" rel="noopener"
+                href="https://wa.me/5492612084544?text=Hola%20Adri%C3%A1n%2C%20me%20interesa%20sumar%20IA%20a%20mi%20negocio.">Quiero sumar IA</a>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-index" aria-hidden="true">03</span>
+            <div class="card-content">
+              <h3>Automatizaci&oacute;n de procesos</h3>
+              <p class="card-desc">Planillas que se llenan solas, emails autom&aacute;ticos, alertas y reportes, conectando tus herramientas con n8n.</p>
+              <p class="service-proof">Ejemplos: Delta, Terrasol.</p>
+              <div class="card-tags"><span>n8n</span><span>Planillas</span><span>Alertas</span></div>
+              <a class="btn btn-secondary small btn-solution btn-liquid" target="_blank" rel="noopener"
+                href="https://wa.me/5492612084544?text=Hola%20Adri%C3%A1n%2C%20quiero%20automatizar%20una%20tarea%20de%20mi%20negocio.">Quiero automatizar</a>
+            </div>
+          </article>
+        </div>
+        <p class="services-note">Cada proyecto incluye 1 mes de soporte despu&eacute;s de entregarlo. Despu&eacute;s se acuerda seg&uacute;n el alcance.</p>
+      </div>
+    </section>
+
+    <section id="proceso" class="section reveal" aria-label="Cómo trabajo">
+      <div class="container">
+        <h2 class="section-title">C&oacute;mo trabajamos</h2>
+        <ol class="process">
+          <li><h3>Charla corta</h3><p>Me cont&aacute;s c&oacute;mo trabaja hoy tu negocio y qu&eacute; te quita tiempo. Sin costo.</p></li>
+          <li><h3>Propuesta cerrada</h3><p>Te paso qu&eacute; voy a hacer, en qu&eacute; etapas y un precio por el producto terminado.</p></li>
+          <li><h3>Entregas por etapas</h3><p>Ves avances reales y opin&aacute;s antes de seguir, no al final.</p></li>
+          <li><h3>Lanzamiento y soporte</h3><p>Lo dejo funcionando, te ense&ntilde;o a usarlo y quedo un mes para ajustes.</p></li>
+        </ol>
+      </div>
     </section>
 
     <section id="sobre-mi" class="section reveal" aria-label="Sobre mí">
@@ -204,14 +365,13 @@
         <h2 class="section-title">Sobre mí</h2>
         <div class="executive-profile">
           <div class="profile-header">
-            <p class="lead-text">Soy Adri&aacute;n, T&eacute;cnico Universitario en Programaci&oacute;n por la UTN Mendoza. Construyo productos completos para negocios: la web que trae clientes, la app que usan, el panel donde el due&ntilde;o lo maneja todo y la inteligencia artificial que responde y ordena el trabajo, como parte del producto y no como un agregado.</p>
-            <p class="profile-bio">Trabajo con JavaScript/TypeScript, Python y Java; frameworks como React, Next.js, NestJS, Spring Boot y FastAPI; bases SQL y NoSQL; y despliegue con Docker y Vercel. También automatizo procesos con n8n, conectando herramientas y datos para ahorrar tiempo real a quien los usa.</p>
-            <p class="profile-bio">Organizo el trabajo con SDD y TDD: primero especifico qu&eacute; hay que lograr, despu&eacute;s valido con tests. As&iacute; el c&oacute;digo queda predecible y mantenible. Y como estudi&eacute; Ciencias Econ&oacute;micas en el secundario, pienso cada sistema en t&eacute;rminos de ventas, tiempo y costos del negocio.</p>
+            <p class="lead-text">Soy Adri&aacute;n, T&eacute;cnico Universitario en Programaci&oacute;n (UTN Mendoza). Hago productos completos: la web que trae clientes, la app que usan, el panel donde el due&ntilde;o maneja todo y la IA que responde y ordena el trabajo.</p>
+            <p class="profile-bio">Primero especifico qu&eacute; hay que lograr y despu&eacute;s lo valido con tests, as&iacute; lo que entrego funciona y se puede mantener. Por mi formaci&oacute;n en Ciencias Econ&oacute;micas, pienso cada sistema en ventas, tiempo y costos.</p>
           </div>
         </div>
 
         <section id="estudios" class="studies-section" aria-label="Estudios">
-          <h2 class="section-title">Estudios</h2>
+          <h3 class="studies-title">Estudios</h3>
           <div class="studies-grid">
             <div class="study-card">
               <img class="study-logo" src="https://www4.frm.utn.edu.ar/wp-content/uploads/2021/05/logo-1.png"
@@ -422,181 +582,6 @@
       </div>
     </section>
 
-    <section id="proyectos" class="section projects-section reveal" aria-label="Proyectos">
-      <div class="container">
-        <p class="projects-eyebrow">Trabajo seleccionado</p>
-        <h2 class="section-title">Proyectos</h2>
-        <p class="projects-lead">Productos reales, con capturas de c&oacute;mo funcionan. Toc&aacute; cualquiera para ver el caso completo.</p>
-
-        <div class="featured-list">
-          <article class="featured" style="--tone:#f5c518">
-            <a href="#modal-delta" class="featured-media open-modal" data-modal="#modal-delta" aria-label="Ver caso Delta">
-              <img src="assets/proyectos/delta-cover.webp" width="1200" height="750" alt="Delta: landing en computadora y app en el celular" loading="lazy" decoding="async">
-            </a>
-            <div class="featured-body">
-              <p class="featured-kind">Cliente · Fintech · Web + app iOS/Android + panel</p>
-              <h3>Delta</h3>
-              <p class="featured-problem">Una fintech necesitaba pasar de un dise&ntilde;o en Canva a un producto real: que sus clientes compren desde una app y que el due&ntilde;o lo maneje todo sin depender de un programador.</p>
-              <ul class="featured-points">
-                <li>App para iOS y Android con tienda, carrito, pedidos y asistente con IA</li>
-                <li>Panel donde el due&ntilde;o edita productos, textos y la portada de la app, y se ve al instante</li>
-                <li>Ingreso con c&oacute;digo por email y emails autom&aacute;ticos con n8n</li>
-              </ul>
-              <div class="featured-stack"><span>Astro</span><span>React</span><span>Expo</span><span>Supabase</span><span>n8n</span></div>
-              <a href="#modal-delta" class="card-link open-modal" data-modal="#modal-delta" aria-controls="modal-delta">Ver caso completo</a>
-            </div>
-          </article>
-
-          <article class="featured featured--flip" style="--tone:#7aa2ff">
-            <a href="#modal-nodo" class="featured-media open-modal" data-modal="#modal-nodo" aria-label="Ver caso Nodo Omnicrm">
-              <img src="assets/proyectos/nodo-cover.webp" width="1200" height="750" alt="Nodo Omnicrm: portada del sistema en computadora y celular" loading="lazy" decoding="async">
-            </a>
-            <div class="featured-body">
-              <p class="featured-kind">Producto propio · SaaS · CRM con IA</p>
-              <h3>Nodo Omnicrm</h3>
-              <p class="featured-problem">Las pymes atienden por WhatsApp, Instagram y Messenger a la vez y pierden consultas. Nodo junta todos los chats en una bandeja y suma un asistente de IA que responde con los datos del negocio.</p>
-              <ul class="featured-points">
-                <li>Bandeja omnicanal: WhatsApp, Instagram, Messenger, Telegram y email</li>
-                <li>Contactos, agenda, presupuestos, cobros con Mercado Pago y campa&ntilde;as</li>
-                <li>Cada empresa se registra sola y paga una suscripci&oacute;n mensual</li>
-              </ul>
-              <div class="featured-stack"><span>Next.js</span><span>NestJS</span><span>PostgreSQL</span><span>Redis</span><span>IA</span></div>
-              <a href="#modal-nodo" class="card-link open-modal" data-modal="#modal-nodo" aria-controls="modal-nodo">Ver caso completo</a>
-            </div>
-          </article>
-
-          <article class="featured" style="--tone:#4fd1a5">
-            <a href="#modal-np" class="featured-media open-modal" data-modal="#modal-np" aria-label="Ver caso Nodo Propiedades">
-              <img src="assets/proyectos/np-cover.webp" width="1200" height="750" alt="Nodo Propiedades: pipeline de leads por temperatura" loading="lazy" decoding="async">
-            </a>
-            <div class="featured-body">
-              <p class="featured-kind">Tesis aprobada · Inmobiliarias · Bot con IA</p>
-              <h3>Nodo Propiedades</h3>
-              <p class="featured-problem">Una inmobiliaria recibe decenas de consultas y no sabe cu&aacute;les est&aacute;n listas para comprar. El bot conversa, entiende qu&eacute; busca cada persona y le avisa al vendedor cuando el lead est&aacute; caliente.</p>
-              <ul class="featured-points">
-                <li>Atiende por Telegram y WhatsApp las 24 horas</li>
-                <li>Extrae zona, presupuesto y urgencia, y clasifica el lead por temperatura</li>
-                <li>28 de 30 conversaciones bien clasificadas en la validaci&oacute;n</li>
-              </ul>
-              <div class="featured-stack"><span>n8n</span><span>IA</span><span>React</span><span>Docker</span></div>
-              <a href="#modal-np" class="card-link open-modal" data-modal="#modal-np" aria-controls="modal-np">Ver caso completo</a>
-            </div>
-          </article>
-        </div>
-
-        <h3 class="more-title">M&aacute;s trabajos</h3>
-        <div class="grid projects-grid">
-          <article class="card project-card">
-            <div class="card-media">
-              <img src="videos de proyectos/foodstore/inicio.jpg"
-                alt="FoodStore — inicio de la tienda" loading="lazy">
-              <span class="project-badge">Caso de estudio</span>
-            </div>
-            <div class="card-body">
-              <p class="result-metric">Gastronom&iacute;a · Web</p>
-              <h3>FoodStore</h3>
-              <p class="card-desc">Tienda online de pedidos con backoffice de cat&aacute;logo, stock y cocina en tiempo real.</p>
-              <a href="#modal-p4" class="card-link open-modal" data-modal="#modal-p4" aria-controls="modal-p4">Ver caso</a>
-            </div>
-          </article>
-          <article class="card project-card">
-            <div class="card-media">
-              <img src="videos de proyectos/alto chori/login.jpg"
-                alt="Alto Chori — pantalla de login" loading="lazy">
-              <span class="project-badge">Caso de estudio</span>
-            </div>
-            <div class="card-body">
-              <p class="result-metric">Gastronom&iacute;a · POS</p>
-              <h3>Alto Chori</h3>
-              <p class="card-desc">Sistema de caja, cocina y stock para parrilla.</p>
-              <a href="#modal-p3" class="card-link open-modal" data-modal="#modal-p3" aria-controls="modal-p3">Ver caso</a>
-            </div>
-          </article>
-          <article class="card project-card">
-            <div class="card-media">
-              <img src="cubika web proyecto 1/46a8ac6b-58a0-4409-9afd-6ee078d58b91.png"
-                alt="Proyecto 1 - imagen principal" loading="lazy">
-              <span class="project-badge">Caso de estudio</span>
-            </div>
-            <div class="card-body">
-              <p class="result-metric">Arquitectura · Web</p>
-              <h3>Cubika</h3>
-              <p class="card-desc">Sitio y panel de administraci&oacute;n para una empresa de arquitectura y construcci&oacute;n.</p>
-              <a href="#modal-p1" class="card-link open-modal" data-modal="#modal-p1" aria-controls="modal-p1">Ver caso</a>
-            </div>
-          </article>
-          <article class="card project-card">
-            <div class="card-media">
-              <img src="videos de proyectos/proyecto 2 video/3f3ea2f6-47e9-4919-88cc-01427464c179.png"
-                alt="Portada Grupo Cardozo Seguros Web" loading="lazy">
-              <span class="project-badge">Caso de estudio</span>
-            </div>
-            <div class="card-body">
-              <p class="result-metric">Seguros · Web</p>
-              <h3>Grupo Cardozo Seguros</h3>
-              <p class="card-desc">Web corporativa pensada para recibir consultas por WhatsApp.</p>
-              <a href="#modal-p2" class="card-link open-modal" data-modal="#modal-p2" aria-controls="modal-p2">Ver caso</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="servicios" class="section reveal" aria-label="Servicios">
-      <div class="container">
-        <h2 class="section-title">Servicios</h2>
-        <p class="services-lead">Eleg&iacute; por el problema que quer&eacute;s resolver. Si no sab&eacute;s cu&aacute;l es, escribime y lo vemos juntos.</p>
-        <div class="grid services-grid">
-          <article class="service-card">
-            <span class="service-index" aria-hidden="true">01</span>
-            <div class="card-content">
-              <h3>Webs, apps y sistemas a medida</h3>
-              <p class="card-desc">Para negocios que todav&iacute;a trabajan con planillas, papel o mensajes sueltos: tiendas, paneles de gesti&oacute;n, sistemas de caja y apps para iOS y Android.</p>
-              <p class="service-proof">Ejemplos: Delta, Alto Chori, Cubika.</p>
-              <div class="card-tags"><span>Web</span><span>App m&oacute;vil</span><span>Panel</span></div>
-              <a class="btn btn-secondary small btn-solution btn-liquid" target="_blank" rel="noopener"
-                href="https://wa.me/5492612084544?text=Hola%20Adri%C3%A1n%2C%20quiero%20una%20web/app/sistema%20para%20mi%20negocio.">Quiero un sistema</a>
-            </div>
-          </article>
-          <article class="service-card">
-            <span class="service-index" aria-hidden="true">02</span>
-            <div class="card-content">
-              <h3>Sistemas con IA integrada</h3>
-              <p class="card-desc">Asistentes que responden consultas con los datos reales de tu negocio, califican clientes y avisan cuando hay una venta lista. No chatbots de adorno.</p>
-              <p class="service-proof">Ejemplos: Nodo Omnicrm, Nodo Propiedades.</p>
-              <div class="card-tags"><span>IA</span><span>WhatsApp</span><span>CRM</span></div>
-              <a class="btn btn-secondary small btn-solution btn-liquid" target="_blank" rel="noopener"
-                href="https://wa.me/5492612084544?text=Hola%20Adri%C3%A1n%2C%20me%20interesa%20sumar%20IA%20a%20mi%20negocio.">Quiero sumar IA</a>
-            </div>
-          </article>
-          <article class="service-card">
-            <span class="service-index" aria-hidden="true">03</span>
-            <div class="card-content">
-              <h3>Automatizaci&oacute;n de procesos</h3>
-              <p class="card-desc">Conecto tus herramientas con n8n para cortar el copiar y pegar: planillas que se llenan solas, emails autom&aacute;ticos, alertas y reportes diarios.</p>
-              <p class="service-proof">Ejemplo: los emails y avisos autom&aacute;ticos de Delta.</p>
-              <div class="card-tags"><span>n8n</span><span>Planillas</span><span>Alertas</span></div>
-              <a class="btn btn-secondary small btn-solution btn-liquid" target="_blank" rel="noopener"
-                href="https://wa.me/5492612084544?text=Hola%20Adri%C3%A1n%2C%20quiero%20automatizar%20una%20tarea%20de%20mi%20negocio.">Quiero automatizar</a>
-            </div>
-          </article>
-        </div>
-        <p class="services-note">Cada proyecto incluye 1 mes de soporte despu&eacute;s de entregarlo. Despu&eacute;s se acuerda seg&uacute;n el alcance.</p>
-      </div>
-    </section>
-
-    <section id="proceso" class="section reveal" aria-label="Cómo trabajo">
-      <div class="container">
-        <h2 class="section-title">C&oacute;mo trabajamos</h2>
-        <ol class="process">
-          <li><h3>Charla corta</h3><p>Me cont&aacute;s c&oacute;mo trabaja hoy tu negocio y qu&eacute; te quita tiempo. Sin costo.</p></li>
-          <li><h3>Propuesta cerrada</h3><p>Te paso qu&eacute; voy a hacer, en qu&eacute; etapas y un precio por el producto terminado.</p></li>
-          <li><h3>Entregas por etapas</h3><p>Ves avances reales y opin&aacute;s antes de seguir, no al final.</p></li>
-          <li><h3>Lanzamiento y soporte</h3><p>Lo dejo funcionando, te ense&ntilde;o a usarlo y quedo un mes para ajustes.</p></li>
-        </ol>
-      </div>
-    </section>
-
     <section id="preguntas" class="section reveal" aria-label="Preguntas frecuentes">
       <div class="container faq-wrap">
         <h2 class="section-title">Preguntas frecuentes</h2>
@@ -625,7 +610,7 @@
 
 
   <a class="wa-float" href="https://wa.me/5492612084544?text=Hola%20Adri%C3%A1n%2C%20vi%20tu%20portfolio%20y%20quiero%20contarte%20un%20proyecto." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
-    <img src="iconos/580b57fcd9996e24bc43c543-88.png?v=icons-hd4" alt="" width="28" height="28">
+    <img src="assets/icons/whatsapp-white.svg" alt="" width="30" height="30">
   </a>
 
   <footer class="site-footer reveal">

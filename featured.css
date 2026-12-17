@@ -150,3 +150,97 @@ html, body { overflow-x: clip; }
 /* Logos oficiales en negro: versión clara para fondo oscuro */
 .matrix-badge img[src$="/expo.svg"] { filter: brightness(0) invert(1); }
 .matrix-badge img[src$="/nextjs.svg"] { filter: invert(1); }
+
+/* ===== Compacto 2026-12e ===== */
+/* Ritmo general más corto */
+.section { padding: 60px 0; }
+.section-title { font-size: 28px; margin-bottom: 22px; }
+.hero { padding-top: 84px; padding-bottom: 36px; }
+.hero-copy h1 { font-size: 44px; }
+.hero-pitch { font-size: 16px; max-width: 42ch; }
+.hero-clients { margin: 18px 0 0; font-size: 13px; color: rgba(255,255,255,.62); }
+.hero-clients span { display: inline-block; margin-right: 8px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600;
+  color: rgba(212,175,120,.95); border: 1px solid rgba(212,175,120,.3); }
+.proof { margin-bottom: 0; }
+.proof-list li { padding: 14px 18px; gap: 2px; }
+.proof-list strong { font-size: 14px; }
+.proof-list span { font-size: 12.5px; }
+.projects-lead, .services-lead { margin: -8px 0 22px; font-size: 15px; }
+.executive-profile { margin-bottom: 28px; }
+.lead-text { font-size: 17px !important; line-height: 1.6 !important; }
+.profile-bio { font-size: 15px; margin-top: 10px; }
+.studies-title { margin: 0 0 12px; font-size: 16px; color: rgba(255,255,255,.8); }
+.studies-section { margin-top: 0; }
+
+/* Proyectos destacados: 3 tarjetas, mismo tamaño */
+.fgrid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; margin-bottom: 40px; }
+.fcard { display: flex; flex-direction: column; border-radius: 16px; overflow: hidden;
+  border: 1px solid rgba(255,255,255,.09); background: linear-gradient(170deg, rgba(255,255,255,.045), rgba(255,255,255,.012));
+  transition: border-color .25s, transform .25s; }
+.fcard:hover { border-color: color-mix(in srgb, var(--tone) 45%, transparent); transform: translateY(-3px); }
+.fcard-media { display: block; aspect-ratio: 16/10; overflow: hidden; background: #0d0e12; }
+.fcard-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.fcard:hover .fcard-media img { transform: scale(1.03); }
+.fcard-media:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.fcard-body { display: flex; flex-direction: column; flex: 1; padding: 16px 18px 18px; }
+.fcard-kind { margin: 0 0 4px; font-size: 12px; font-weight: 600; color: var(--tone); }
+.fcard-body h3 { margin: 0 0 6px; font-size: 20px; letter-spacing: -.015em; color: #fff; }
+.fcard-desc { margin: 0 0 12px; font-size: 14px; line-height: 1.5; color: rgba(255,255,255,.7); }
+.fcard .featured-stack { margin-bottom: 14px; }
+.fcard .featured-stack span { font-size: 11.5px; padding: 3px 9px; }
+.fcard .card-link { margin-top: auto; align-self: flex-start; font-size: 14px; font-weight: 600; color: #fff; text-decoration: none;
+  border-bottom: 1px solid var(--tone); padding-bottom: 2px; }
+.fcard .card-link:hover { color: var(--tone); }
+.more-title { margin: 0 0 14px; font-size: 17px; }
+
+/* Servicios, proceso y FAQ más compactos */
+.process li { padding: 18px 18px 16px; }
+.process li::before { margin-bottom: 10px; width: 28px; height: 28px; font-size: 13px; }
+.faq summary { padding: 14px 32px 14px 0; font-size: 15px; }
+.final-cta { padding: 20px 0 70px; }
+.final-cta-inner { padding: 36px 24px; }
+
+/* WhatsApp flotante: logo oficial */
+.wa-float img { width: 30px; height: 30px; filter: none; }
+
+@media (max-width: 900px) {
+  .fgrid { grid-template-columns: 1fr 1fr; }
+  .fgrid .fcard:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .section { padding: 34px 0; }
+  .hero { padding-top: 76px; padding-bottom: 18px; }
+  .hero-pitch { font-size: 14.5px; }
+  .hero-clients { font-size: 12px; line-height: 1.7; }
+  .proof-list li { padding: 11px 12px; }
+  .proof-list strong { font-size: 13px; }
+  .proof-list span { font-size: 11.5px; }
+  .projects-lead, .services-lead { margin: -6px 0 14px; font-size: 13.5px; }
+  .fgrid { grid-template-columns: 1fr; gap: 12px; margin-bottom: 26px; }
+  .fcard-body { padding: 12px 14px 14px; }
+  .fcard-body h3 { font-size: 18px; }
+  .fcard-desc { font-size: 13.5px; margin-bottom: 10px; }
+  .fcard .featured-stack { margin-bottom: 10px; }
+  .lead-text { font-size: 15px !important; }
+  .profile-bio { font-size: 13.5px; }
+  .process li { padding: 12px 14px; }
+  .process h3 { font-size: 15px; }
+  .process p { font-size: 13px; }
+  .faq summary { padding: 12px 30px 12px 0; font-size: 14px; }
+  .faq details p { font-size: 13.5px; }
+  .final-cta-inner { padding: 26px 16px; }
+  .final-cta h2 { font-size: 22px; }
+  .final-cta p { font-size: 14px; margin-bottom: 16px; }
+  #servicios .service-card { padding: 14px !important; }
+  #servicios .service-card h3 { font-size: 16px !important; }
+  #servicios .service-card .card-desc { font-size: 13.5px !important; }
+  .service-proof { font-size: 12px; margin-bottom: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .fcard, .fcard-media img { transition: none; } }
+/* Más trabajos: 4 tarjetas chicas en una fila */
+@media (min-width: 1000px) {
+  #proyectos .projects-grid { grid-template-columns: repeat(4, minmax(0,1fr)) !important; gap: 14px !important; }
+  #proyectos .projects-grid .card-content { padding: 12px 14px 14px !important; }
+  #proyectos .projects-grid h3 { font-size: 16px !important; }
+  #proyectos .projects-grid .card-desc { font-size: 13px !important; }
+}
