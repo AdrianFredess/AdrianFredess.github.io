@@ -1,0 +1,117 @@
+/* ===== Casos de estudio v2 — mismo diseño en los 7 casos, pensado primero para celular ===== */
+.modal { padding: 24px; }
+.modal .modal-content.case-study {
+  width: min(1080px, 100%);
+  max-height: min(92vh, 960px);
+  max-height: min(92dvh, 960px);
+  padding: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  display: block;
+  border-radius: 22px;
+  border: 1px solid rgba(255,255,255,.1);
+  background: #0e0f13;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,.18) transparent;
+}
+.modal .modal-content.case-study:focus { outline: none; }
+
+/* Barra superior fija con el cierre */
+.modal .case-study .modal-close {
+  position: sticky; top: 12px; float: right; margin: 12px 12px -56px auto;
+  width: 44px !important; height: 44px !important; border-radius: 50%;
+  background: rgba(14,15,19,.82); border: 1px solid rgba(255,255,255,.16);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); z-index: 5; cursor: pointer;
+}
+.modal .case-study .modal-close:hover { background: rgba(40,42,50,.9); }
+.modal .case-study .modal-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.modal .case-study .case-header { padding: 34px 40px 22px !important; padding-right: 80px !important; }
+.modal .case-study .case-header .case-label { font-size: 12px !important; letter-spacing: .02em !important; text-transform: none !important; color: rgba(212,175,120,.95); font-weight: 600; }
+.modal .case-study .case-header h2 { font-size: clamp(26px, 3.6vw, 38px) !important; margin: 6px 0 10px !important; letter-spacing: -.025em; line-height: 1.08; }
+.modal .case-study .case-summary { font-size: 16px !important; line-height: 1.6 !important; color: rgba(255,255,255,.72); max-width: 68ch; }
+
+/* Cuerpo: primero las imágenes, después el caso */
+.modal .case-study .case-body { display: flex !important; flex-direction: column; gap: 0 !important; }
+.modal .case-study .case-body > * { min-width: 0; max-width: 100%; }
+.modal .case-study .case-media { order: -1; gap: 14px; padding: 0 0 6px; min-width: 0; width: 100%; max-width: 100%; overflow: hidden; display: flex; flex-direction: column; }
+.modal .case-study .gallery-grid { max-width: 100%; box-sizing: border-box; }
+.modal .case-study .case-copy { padding: 26px 40px 36px; gap: 22px; }
+
+/* Galerías: carrusel horizontal con imágenes completas, sin recortes */
+.modal .case-study .gallery-grid {
+  display: flex !important; gap: 14px !important; margin: 0 !important;
+  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+  padding: 2px 40px 10px; scroll-padding-inline: 40px;
+  scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.2) transparent;
+}
+.modal .case-study .gallery-grid::-webkit-scrollbar { height: 6px; }
+.modal .case-study .gallery-grid::-webkit-scrollbar-thumb { background: rgba(255,255,255,.18); border-radius: 6px; }
+.modal .case-study .gallery-grid img {
+  flex: none; height: 360px; width: auto; max-width: none; aspect-ratio: auto !important;
+  object-fit: contain; border-radius: 12px; scroll-snap-align: start;
+  border: 1px solid rgba(255,255,255,.1); background: #16171c; transform: none !important;
+}
+.modal .case-study .gallery-grid img:hover { border-color: rgba(110,231,255,.45); }
+.modal .case-study .gallery-grid--phones img { height: 380px; border-radius: 20px; }
+.modal .case-study .gallery-grid img.is-phone { border-radius: 20px; }
+.modal .case-study .project-video {
+  display: block; width: calc(100% - 80px); margin: 0 40px; max-height: 460px !important; height: auto;
+  object-fit: contain !important; background: #000; border-radius: 14px !important;
+}
+.modal .case-study .case-media-hint { margin: 0 40px; font-size: 13px; color: rgba(255,255,255,.5); }
+
+/* Desafío / Qué hice / Resultado en tres columnas */
+.modal .case-study .case-structure { display: grid !important; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px !important; }
+.modal .case-study .case-section { padding: 18px 18px 20px !important; border-radius: 14px; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.08); }
+.modal .case-study .case-step { font-size: 12px !important; color: var(--accent); letter-spacing: .04em; margin-bottom: 8px; }
+.modal .case-study .case-section h4 { font-size: 16px !important; margin: 0 0 6px !important; }
+.modal .case-study .case-section p { font-size: 14.5px !important; line-height: 1.6 !important; color: rgba(255,255,255,.7); }
+.modal .case-study .case-meta { gap: 8px !important; }
+.modal .case-study .case-meta span { font-size: 13px !important; padding: 5px 12px !important; color: rgba(255,255,255,.82); border-color: rgba(255,255,255,.14); background: rgba(255,255,255,.04); }
+.modal .case-study .case-cta-row { gap: 10px; }
+.modal .case-study .case-cta {
+  font-size: 14px; padding: 11px 18px; border-radius: 999px; border: 1px solid rgba(110,231,255,.45);
+  color: #fff; background: rgba(110,231,255,.08); min-height: 44px; text-decoration: none;
+}
+.modal .case-study .case-cta:hover { background: rgba(110,231,255,.16); border-color: var(--accent); }
+.modal .case-study .case-note { margin-top: -10px; }
+
+/* Bloqueo del fondo mientras el caso está abierto */
+html.modal-locked, html.modal-locked body { overflow: hidden !important; }
+html.modal-locked .wa-float { display: none; }
+
+@media (max-width: 900px) {
+  .modal .case-study .case-structure { grid-template-columns: 1fr; }
+}
+
+/* Celular: el caso ocupa toda la pantalla, como una app */
+@media (max-width: 640px) {
+  .modal { padding: 0 !important; align-items: stretch !important; }
+  .modal .modal-content.case-study {
+    width: 100% !important; height: 100vh; height: 100dvh; max-height: none !important;
+    border-radius: 0 !important; border: 0; padding: 0 !important;
+    padding-bottom: env(safe-area-inset-bottom) !important;
+  }
+  .modal .case-study .modal-close { top: calc(10px + env(safe-area-inset-top)); margin: calc(10px + env(safe-area-inset-top)) 12px -54px auto; }
+  .modal .case-study .case-header { padding: calc(22px + env(safe-area-inset-top)) 20px 18px !important; padding-right: 68px !important; }
+  .modal .case-study .case-header h2 { font-size: 28px !important; }
+  .modal .case-study .case-summary { font-size: 15px !important; }
+  .modal .case-study .gallery-grid { padding: 2px 20px 8px; scroll-padding-inline: 20px; gap: 10px !important; }
+  .modal .case-study .gallery-grid img { height: auto; width: 86vw; max-height: 62vh; }
+  .modal .case-study .gallery-grid--phones img { width: 58vw; height: auto; max-height: none; border-radius: 18px; }
+  .modal .case-study .project-video { width: calc(100% - 40px); margin: 0 20px; max-height: 56vh !important; }
+  .modal .case-study .case-media-hint { margin: 0 20px; }
+  .modal .case-study .case-copy { padding: 20px 20px 32px; gap: 18px; }
+  .modal .case-study .case-section { padding: 16px !important; }
+  .modal .case-study .case-section h4 { font-size: 15.5px !important; }
+  .modal .case-study .case-section p { font-size: 14.5px !important; }
+  .modal .case-study .case-meta span { font-size: 12.5px !important; padding: 5px 11px !important; }
+  .modal .case-study .case-cta-row, .modal .case-study > .case-body .case-cta { width: 100%; }
+  .modal .case-study .case-cta { justify-content: center; width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .modal .case-study .gallery-grid { scroll-behavior: auto; }
+}
